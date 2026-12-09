@@ -181,8 +181,8 @@ Bridging strategy and engineering — budgets, agile delivery, and cross-functio
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=transpyre001&show_icons=true&theme=dark&bg_color=0D0D0B&title_color=C8613A&icon_color=E0A184&text_color=F4F1EA&border_color=26251F&hide_border=false" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=transpyre001&layout=compact&theme=dark&bg_color=0D0D0B&title_color=C8613A&text_color=F4F1EA&border_color=26251F" />
+<img height="165" src="https://raw.githubusercontent.com/transpyre001/transpyre001/main/assets/stats/stats.svg" />
+<img height="165" src="https://raw.githubusercontent.com/transpyre001/transpyre001/main/assets/stats/top-langs.svg" />
 
 </div>
 
