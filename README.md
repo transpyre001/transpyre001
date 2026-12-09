@@ -3,13 +3,13 @@
 <h1>Sergey Arutyunov</h1>
 
 <strong>Senior Full-Stack Engineer & Digital Project Manager</strong><br/>
-<sub>10+ years turning business strategy into shipping software.</sub>
+<sub>10+ years building production web platforms and AI-powered applications.</sub>
 
 <br/><br/>
 
-<a href="https://sergeyarutyunov.vercel.app"><img src="https://img.shields.io/badge/Portfolio-sergeyarutyunov.vercel.app-26251F?style=flat-square" /></a>
-<a href="https://www.linkedin.com/in/sergeyarutyunov/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
-<a href="mailto:software.top0808@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-555555?style=flat-square&logo=gmail&logoColor=white" /></a>
+<a href="https://sergeyarutyunov.vercel.app"><img src="https://img.shields.io/badge/Portfolio-26251F?style=flat-square" /></a>
+<a href="https://www.linkedin.com/in/sergeyarutyunov/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:software.top0808@gmail.com"><img src="https://img.shields.io/badge/Email-555555?style=flat-square&logo=gmail&logoColor=white" /></a>
 <img src="https://img.shields.io/badge/Boston%2C_MA-8A857A?style=flat-square" />
 
 </div>
@@ -27,130 +27,102 @@ Senior engineer and project lead with **10+ years** building production web plat
 
 ---
 
-## 3D Contribution Graph
+## Featured Projects
 
-<div align="center">
+### Real Estate Owner Dashboard & Management Solution
+**Role-based operations platform** · React · TypeScript · Node · PostgreSQL
+- Consolidated phone/text/spreadsheet workflows into one role-driven system (intake, workflow, financials)
+- Built product-level pricing rules that propagate across the public site and dashboard
+- Result: ~6 hours/week saved in owner admin time; proposal turnaround under 24 hours
 
-<img src="https://raw.githubusercontent.com/transpyre001/transpyre001/main/profile-3d-contrib/profile-night-rainbow.svg" alt="3D Contribution Graph" width="100%" />
+### Armenian Mirror-Spectator — Digital Transformation
+**86-year media archive modernization** · WordPress · Custom Themes · iOS/Android
+- Rebuilt information architecture and full template system across homepage, archives, and articles
+- Preserved decades of searchable archive while modernizing daily publishing
+- Result: +30% YoY readership; custom mobile app shipped
 
-</div>
+### Travel Gyumri — Booking Platform
+**Custom tour booking & payments** · WordPress · Custom Plugin · PayPal
+- Built custom booking logic for fixed-date tours, capacity limits, and heritage inquiries
+- Implemented deposits, full payments, and reviews tied to specific departures
+- Result: improved tour requests and strong SEO positioning
+
+### Gulbankian's Florist — E-commerce Rebuild
+**Product-level fulfillment system** · WooCommerce · Checkout Rebuild
+- Rebuilt fulfillment at the product level (local delivery vs. nationwide shipping)
+- Rebuilt checkout to handle mixed carts with per-group date and address
+- Result: +15% YoY revenue growth
+
+> Full case studies → [sergeyarutyunov.vercel.app](https://sergeyarutyunov.vercel.app/#projects)
+
+---
+
+## Experience
+
+**Software Development & AI Solutions Lead** — Creative Repute · *2025–Present*
+Built LLM-powered workflows and evaluated model output for accuracy and cost; code review across a distributed engineering team.
+
+**Digital Technology & Platform Lead** — Inizio Evoke · *2025*
+Delivered healthcare campaign assets for a biopharma client; improved resource utilization by 15% through delivery monitoring.
+
+**Senior Web Platform & CMS Lead** — Havas Health & You · *2024*
+Led a 70-site enterprise Drupal upgrade and 20+ deployments; drove a 25% increase in on-time delivery.
+
+**Web Platform & CMS Lead** — Watts · *2022–2023*
+Led an enterprise Sitecore CMS migration across content, UX, QA, and production deployment.
+
+**Founder & Full-Stack Lead** — Pantoo · *2012–2019*
+Founded and ran a digital solutions business, delivering full-stack websites and web applications end to end.
 
 ---
 
 ## Tech Stack
 
-<div align="center">
+**Core:** React · Next.js · TypeScript · Node.js · Python · PostgreSQL
 
-**Languages**
+**AI / LLM:** OpenAI · RAG · AI Agents · Prompt Engineering · Model Evaluation
 
-<img src="https://raw.githubusercontent.com/transpyre001/transpyre001/main/assets/stack/typescript.svg" alt="TypeScript" width="56" />
-<img src="https://raw.githubusercontent.com/transpyre001/transpyre001/main/assets/stack/javascript.svg" alt="JavaScript" width="56" />
-<img src="https://raw.githubusercontent.com/transpyre001/transpyre001/main/assets/stack/python.svg" alt="Python" width="56" />
-<img src="https://raw.githubusercontent.com/transpyre001/transpyre001/main/assets/stack/php.svg" alt="PHP" width="56" />
-<img src="https://raw.githubusercontent.com/transpyre001/transpyre001/main/assets/stack/cplusplus.svg" alt="C++" width="56" />
-<img src="https://raw.githubusercontent.com/transpyre001/transpyre001/main/assets/stack/rust.svg" alt="Rust" width="56" />
-<img src="https://raw.githubusercontent.com/transpyre001/transpyre001/main/assets/stack/java.svg" alt="Java" width="56" />
-<img src="https://raw.githubusercontent.com/transpyre001/transpyre001/main/assets/stack/csharp.svg" alt="C#" width="56" />
+**Backend & Data:** FastAPI · Django · Laravel · .NET · SQL · Redis
 
-**Frontend**
+**Cloud & DevOps:** AWS · Docker · Kubernetes · CI/CD
 
-<img src="https://raw.githubusercontent.com/transpyre001/transpyre001/main/assets/stack/react.svg" alt="React" width="56" />
-<img src="https://raw.githubusercontent.com/transpyre001/transpyre001/main/assets/stack/nextdotjs.svg" alt="Next.js" width="56" />
-<img src="https://raw.githubusercontent.com/transpyre001/transpyre001/main/assets/stack/html5.svg" alt="HTML5" width="56" />
-<img src="https://raw.githubusercontent.com/transpyre001/transpyre001/main/assets/stack/css3.svg" alt="CSS3" width="56" />
-<img src="https://raw.githubusercontent.com/transpyre001/transpyre001/main/assets/stack/tailwindcss.svg" alt="Tailwind" width="56" />
+**CMS & Platforms:** Drupal · Sitecore · WordPress
 
-**Backend**
-
-<img src="https://raw.githubusercontent.com/transpyre001/transpyre001/main/assets/stack/nodedotjs.svg" alt="Node.js" width="56" />
-<img src="https://raw.githubusercontent.com/transpyre001/transpyre001/main/assets/stack/fastapi.svg" alt="FastAPI" width="56" />
-<img src="https://raw.githubusercontent.com/transpyre001/transpyre001/main/assets/stack/django.svg" alt="Django" width="56" />
-<img src="https://raw.githubusercontent.com/transpyre001/transpyre001/main/assets/stack/laravel.svg" alt="Laravel" width="56" />
-<img src="https://raw.githubusercontent.com/transpyre001/transpyre001/main/assets/stack/dotnet.svg" alt=".NET" width="56" />
-
-**AI & LLM**
-
-<img src="https://raw.githubusercontent.com/transpyre001/transpyre001/main/assets/stack/openai.svg" alt="OpenAI" width="56" />
-<img src="https://img.shields.io/badge/RAG-26251F?style=flat-square" alt="RAG" height="20" />
-<img src="https://img.shields.io/badge/AI_Agents-26251F?style=flat-square" alt="AI Agents" height="20" />
-<img src="https://img.shields.io/badge/Prompt_Engineering-26251F?style=flat-square" alt="Prompt Engineering" height="20" />
-
-**Data & Cloud**
-
-<img src="https://raw.githubusercontent.com/transpyre001/transpyre001/main/assets/stack/postgresql.svg" alt="PostgreSQL" width="56" />
-<img src="https://raw.githubusercontent.com/transpyre001/transpyre001/main/assets/stack/aws.svg" alt="AWS" width="56" />
-<img src="https://raw.githubusercontent.com/transpyre001/transpyre001/main/assets/stack/docker.svg" alt="Docker" width="56" />
-<img src="https://raw.githubusercontent.com/transpyre001/transpyre001/main/assets/stack/kubernetes.svg" alt="Kubernetes" width="56" />
-
-**CMS & Platforms**
-
-<img src="https://raw.githubusercontent.com/transpyre001/transpyre001/main/assets/stack/drupal.svg" alt="Drupal" width="56" />
-<img src="https://raw.githubusercontent.com/transpyre001/transpyre001/main/assets/stack/wordpress.svg" alt="WordPress" width="56" />
-<img src="https://raw.githubusercontent.com/transpyre001/transpyre001/main/assets/stack/mysql.svg" alt="SQL" width="56" />
-
-</div>
-
----
-
-## What I Do
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### Full-Stack Development
-End-to-end delivery — React/Next.js front ends, Node/Python APIs, and relational data layers built to scale.
-
-</td>
-<td width="50%" valign="top">
-
-### AI & LLM Applications
-Agentic systems, RAG, prompt engineering, and model evaluation — AI that holds up in production.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### Enterprise Platforms
-Large-scale CMS migrations (Drupal, Sitecore, WordPress) across dozens of enterprise sites.
-
-</td>
-<td width="50%" valign="top">
-
-### Digital Project Leadership
-Bridging strategy and engineering — budgets, agile delivery, and cross-functional teams.
-
-</td>
-</tr>
-</table>
-
----
-
-## Featured Projects
+<details>
+<summary>Full stack icons</summary>
 
 <div align="center">
 
-<a href="https://sergeyarutyunov.vercel.app/#projects">
-<img src="https://img.shields.io/badge/Real_Estate_Owner_Dashboard-26251F?style=flat-square" />
-</a>
-<a href="https://sergeyarutyunov.vercel.app/#projects">
-<img src="https://img.shields.io/badge/Armenian_Mirror--Spectator-26251F?style=flat-square" />
-</a>
-<a href="https://sergeyarutyunov.vercel.app/#projects">
-<img src="https://img.shields.io/badge/Travel_Gyumri-26251F?style=flat-square" />
-</a>
-<a href="https://sergeyarutyunov.vercel.app/#projects">
-<img src="https://img.shields.io/badge/Gulbankian's_Florist-26251F?style=flat-square" />
-</a>
-<a href="https://sergeyarutyunov.vercel.app/#projects">
-<img src="https://img.shields.io/badge/New_England_Law_Firm-26251F?style=flat-square" />
-</a>
-<a href="https://sergeyarutyunov.vercel.app/#projects">
-<img src="https://img.shields.io/badge/TEEKANNE_Strategy-26251F?style=flat-square" />
-</a>
+<img src="https://raw.githubusercontent.com/transpyre001/transpyre001/main/assets/stack/typescript.svg" alt="TypeScript" width="48" />
+<img src="https://raw.githubusercontent.com/transpyre001/transpyre001/main/assets/stack/javascript.svg" alt="JavaScript" width="48" />
+<img src="https://raw.githubusercontent.com/transpyre001/transpyre001/main/assets/stack/python.svg" alt="Python" width="48" />
+<img src="https://raw.githubusercontent.com/transpyre001/transpyre001/main/assets/stack/react.svg" alt="React" width="48" />
+<img src="https://raw.githubusercontent.com/transpyre001/transpyre001/main/assets/stack/nextdotjs.svg" alt="Next.js" width="48" />
+<img src="https://raw.githubusercontent.com/transpyre001/transpyre001/main/assets/stack/nodedotjs.svg" alt="Node.js" width="48" />
+<img src="https://raw.githubusercontent.com/transpyre001/transpyre001/main/assets/stack/postgresql.svg" alt="PostgreSQL" width="48" />
+<img src="https://raw.githubusercontent.com/transpyre001/transpyre001/main/assets/stack/docker.svg" alt="Docker" width="48" />
+<img src="https://raw.githubusercontent.com/transpyre001/transpyre001/main/assets/stack/aws.svg" alt="AWS" width="48" />
+<img src="https://raw.githubusercontent.com/transpyre001/transpyre001/main/assets/stack/drupal.svg" alt="Drupal" width="48" />
 
 </div>
+</details>
+
+---
+
+## How I Work
+
+- **Ship incrementally** — production reliability over perfect architecture.
+- **Bridge business and engineering** — translate goals into shipped software.
+- **Pragmatic on tech** — pick boring, proven solutions when they win.
+- **Own the outcome** — accountable for delivery, not just code.
+
+---
+
+## Current Focus
+
+- Building **AI/LLM-powered** applications and agentic workflows
+- Deepening **RAG, model evaluation, and prompt reliability** in production
+- **Certifications:** PMI — Generative AI for Project Managers (2025), Google — Project Management (2025)
 
 ---
 
@@ -164,22 +136,22 @@ Bridging strategy and engineering — budgets, agile delivery, and cross-functio
 
 ---
 
-## Experience Highlights
+## 3D Contribution Graph
 
-- **Software Development & AI Solutions Lead** @ Creative Repute — Python/TS/LLM, code review, AI evaluation
-- **Digital Technology Lead** @ Inizio Evoke — healthcare campaigns (Veeva, Workfront)
-- **Senior Web Platform Lead** @ Havas Health & You — 70-site Drupal upgrade, 25% faster delivery
-- **Web Platform Lead** @ Watts — enterprise Sitecore migration
-- **Founder** @ Pantoo — full-stack digital solutions, 7 years
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/transpyre001/transpyre001/main/profile-3d-contrib/profile-night-rainbow.svg" alt="3D Contribution Graph" width="100%" />
+
+</div>
 
 ---
 
 <div align="center">
 
-### Let's build something worth shipping.
+<strong>Let's build something worth shipping.</strong>
 
-<a href="mailto:software.top0808@gmail.com"><img src="https://img.shields.io/badge/Get_in_Touch-C8613A?style=for-the-badge&logo=minutemailer&logoColor=white" /></a>
+<br/><br/>
 
-<sub>Designed & built with React + TypeScript — the portfolio is the case study.</sub>
+<a href="mailto:software.top0808@gmail.com"><img src="https://img.shields.io/badge/Get_in_Touch-26251F?style=flat-square&logo=minutemailer&logoColor=white" /></a>
 
 </div>
