@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="Laravel"><defs><linearGradient id="lg_4d16bf94_bgGrad" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#24201C"/><stop offset="100%" stop-color="#2F2924"/></linearGradient>
+<linearGradient id="lg_4d16bf94_accentGrad" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#E26D3D"/><stop offset="100%" stop-color="#6392BA"/></linearGradient>
+
+    <linearGradient id="lg_4d16bf94_claySlabGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2D2925"/>
+      <stop offset="100%" stop-color="#221E1B"/>
+    </linearGradient>
+    <linearGradient id="lg_4d16bf94_clayTileGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38332D"/>
+      <stop offset="100%" stop-color="#2E2823"/>
+    </linearGradient>
+
+    <filter id="lg_4d16bf94_claySlab" x="-22%" y="-22%" width="144%" height="148%" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="1.2" stdDeviation="1.1" flood-color="#090706" flood-opacity="0.36" result="contact"/>
+      <feDropShadow in="SourceAlpha" dx="0" dy="2.0" stdDeviation="2.0" flood-color="#090706" flood-opacity="0.34" result="ambient"/>
+      <feMerge result="dropShadows"><feMergeNode in="ambient"/><feMergeNode in="contact"/></feMerge>
+
+      <feGaussianBlur in="SourceAlpha" stdDeviation="2.8" result="dome"/>
+      <feDiffuseLighting in="dome" surfaceScale="2.4" diffuseConstant="0.92" lighting-color="#C2B9AF" result="domeLight">
+        <feDistantLight azimuth="250" elevation="60"/>
+      </feDiffuseLighting>
+      <feComposite in="domeLight" in2="SourceAlpha" operator="in" result="domeClip"/>
+      <feBlend in="domeClip" in2="SourceGraphic" mode="soft-light" result="litSlab"/>
+
+      <feOffset in="SourceAlpha" dx="0" dy="2.5" result="topOff"/>
+      <feGaussianBlur in="topOff" stdDeviation="2.2" result="topBlur"/>
+      <feComposite in="SourceAlpha" in2="topBlur" operator="out" result="topBand"/>
+      <feFlood flood-color="#FFFFFF" flood-opacity="0.11" result="chalkFlood"/>
+      <feComposite in="chalkFlood" in2="topBand" operator="in" result="chalkLift"/>
+      <feComposite in="chalkLift" in2="litSlab" operator="over" result="slabFace"/>
+
+      <feMerge>
+        <feMergeNode in="dropShadows"/>
+        <feMergeNode in="slabFace"/>
+      </feMerge>
+    </filter>
+
+    <filter id="lg_4d16bf94_clayTile" x="-10%" y="-12%" width="120%" height="132%" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="1.5" stdDeviation="1.6" flood-color="#090706" flood-opacity="0.36" result="c1"/>
+      <feDropShadow in="SourceAlpha" dx="0" dy="3.5" stdDeviation="3.4" flood-color="#090706" flood-opacity="0.42" result="c2"/>
+      <feMerge result="tileShadow"><feMergeNode in="c2"/><feMergeNode in="c1"/></feMerge>
+
+      <feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="tDome"/>
+      <feDiffuseLighting in="tDome" surfaceScale="1.6" diffuseConstant="0.92" lighting-color="#C2B9AF" result="tLight">
+        <feDistantLight azimuth="252" elevation="62"/>
+      </feDiffuseLighting>
+      <feComposite in="tLight" in2="SourceAlpha" operator="in" result="tLightClip"/>
+      <feBlend in="tLightClip" in2="SourceGraphic" mode="soft-light" result="tileFace"/>
+
+      <feMerge>
+        <feMergeNode in="tileShadow"/>
+        <feMergeNode in="tileFace"/>
+      </feMerge>
+    </filter>
+
+    <filter id="lg_4d16bf94_clayLog" x="-12%" y="-24%" width="124%" height="158%" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="1.4" stdDeviation="1.4" flood-color="#090706" flood-opacity="0.36" result="lContact"/>
+      <feDropShadow in="SourceAlpha" dx="0" dy="2.8" stdDeviation="2.6" flood-color="#090706" flood-opacity="0.42" result="lAmb"/>
+      <feMerge result="lShad"><feMergeNode in="lAmb"/><feMergeNode in="lContact"/></feMerge>
+
+      <feGaussianBlur in="SourceAlpha" stdDeviation="1.8" result="lDome"/>
+      <feDiffuseLighting in="lDome" surfaceScale="1.8" diffuseConstant="0.90" lighting-color="#C4BBB2" result="lLight">
+        <feDistantLight azimuth="250" elevation="56"/>
+      </feDiffuseLighting>
+      <feComposite in="lLight" in2="SourceAlpha" operator="in" result="lClip"/>
+      <feBlend in="lClip" in2="SourceGraphic" mode="soft-light" result="lBody"/>
+
+      <feMerge>
+        <feMergeNode in="lShad"/>
+        <feMergeNode in="lBody"/>
+      </feMerge>
+    </filter>
+
+    <filter id="lg_4d16bf94_clayLetter" x="-10%" y="-18%" width="120%" height="145%" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="1.2" stdDeviation="0.9" flood-color="#09080B" flood-opacity="0.42" result="txtDrop"/>
+      <feMerge>
+        <feMergeNode in="txtDrop"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <clipPath id="lg_4d16bf94_shellClip"><path d="M 23.26 7.23 C 24.01 7.03, 39.99 6.61, 40.68 6.75 Q 57.52 6.72 57.08 22.76 C 57.87 24.51, 57.51 40.99, 57.29 41.30 Q 57.36 57.44 41.30 56.40 C 39.99 55.93, 24.01 57.30, 23.06 57.22 Q 6.56 57.28 7.21 40.98 C 7.05 39.49, 6.67 23.51, 6.77 23.26 Q 6.72 6.64 23.26 7.23 Z"/></clipPath></defs><path d="M 23.26 7.23 C 24.01 7.03, 39.99 6.61, 40.68 6.75 Q 57.52 6.72 57.08 22.76 C 57.87 24.51, 57.51 40.99, 57.29 41.30 Q 57.36 57.44 41.30 56.40 C 39.99 55.93, 24.01 57.30, 23.06 57.22 Q 6.56 57.28 7.21 40.98 C 7.05 39.49, 6.67 23.51, 6.77 23.26 Q 6.72 6.64 23.26 7.23 Z" fill="url(#lg_4d16bf94_claySlabGrad)" filter="url(#lg_4d16bf94_claySlab)"/>
+<path d="M 23.26 7.23 C 24.01 7.03, 39.99 6.61, 40.68 6.75 Q 57.52 6.72 57.08 22.76 C 57.87 24.51, 57.51 40.99, 57.29 41.30 Q 57.36 57.44 41.30 56.40 C 39.99 55.93, 24.01 57.30, 23.06 57.22 Q 6.56 57.28 7.21 40.98 C 7.05 39.49, 6.67 23.51, 6.77 23.26 Q 6.72 6.64 23.26 7.23 Z" fill="none" stroke="#FFF4E8" stroke-width="1.2" stroke-opacity="0.11"/><svg width="29" height="29" x="17.5" y="17.5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="#FF2D20"><title>Laravel</title><path d="M23.642 5.43a.364.364 0 01.014.1v5.149c0 .135-.073.26-.189.326l-4.323 2.49v4.934a.378.378 0 01-.188.326L9.93 23.949a.316.316 0 01-.066.027c-.008.002-.016.008-.024.01a.348.348 0 01-.192 0c-.011-.002-.02-.008-.03-.012-.02-.008-.042-.014-.062-.025L.533 18.755a.376.376 0 01-.189-.326V2.974c0-.033.005-.066.014-.098.003-.012.01-.02.014-.032a.369.369 0 01.023-.058c.004-.013.015-.022.023-.033l.033-.045c.012-.01.025-.018.037-.027.014-.012.027-.024.041-.034H.53L5.043.05a.375.375 0 01.375 0L9.93 2.647h.002c.015.01.027.021.04.033l.038.027c.013.014.02.03.033.045.008.011.02.021.025.033.01.02.017.038.024.058.003.011.01.021.013.032.01.031.014.064.014.098v9.652l3.76-2.164V5.527c0-.033.004-.066.013-.098.003-.01.01-.02.013-.032a.487.487 0 01.024-.059c.007-.012.018-.02.025-.033.012-.015.021-.03.033-.043.012-.012.025-.02.037-.028.014-.01.026-.023.041-.032h.001l4.513-2.598a.375.375 0 01.375 0l4.513 2.598c.016.01.027.021.042.031.012.01.025.018.036.028.013.014.022.03.034.044.008.012.019.021.024.033.011.02.018.04.024.06.006.01.012.021.015.032zm-.74 5.032V6.179l-1.578.908-2.182 1.256v4.283zm-4.51 7.75v-4.287l-2.147 1.225-6.126 3.498v4.325zM1.093 3.624v14.588l8.273 4.761v-4.325l-4.322-2.445-.002-.003H5.04c-.014-.01-.025-.021-.04-.031-.011-.01-.024-.018-.035-.027l-.001-.002c-.013-.012-.021-.025-.031-.04-.01-.011-.021-.022-.028-.036h-.002c-.008-.014-.013-.031-.02-.047-.006-.016-.014-.027-.018-.043a.49.49 0 01-.008-.057c-.002-.014-.006-.027-.006-.041V5.789l-2.18-1.257zM5.23.81L1.47 2.974l3.76 2.164 3.758-2.164zm1.956 13.505l2.182-1.256V3.624l-1.58.91-2.182 1.255v9.435zm11.581-10.95l-3.76 2.163 3.76 2.163 3.759-2.164zm-.376 4.978L16.21 7.087 14.63 6.18v4.283l2.182 1.256 1.58.908zm-8.65 9.654l5.514-3.148 2.756-1.572-3.757-2.163-4.323 2.489-3.941 2.27z"/></svg></svg>

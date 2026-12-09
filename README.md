@@ -65,52 +65,50 @@ I bridge **business strategy, technical architecture, and engineering execution*
 
 **Languages**
 
-**Languages**
-
-<img src="https://api.gitlytics.dev/api/logos/typescript.svg?variant=clay&shape=squircle&theme=gitlytics-dark&v=2" alt="TypeScript" width="56" />
-<img src="https://api.gitlytics.dev/api/logos/javascript.svg?variant=clay&shape=squircle&theme=gitlytics-dark&v=2" alt="JavaScript" width="56" />
-<img src="https://api.gitlytics.dev/api/logos/python.svg?variant=clay&shape=squircle&theme=gitlytics-dark&v=2" alt="Python" width="56" />
-<img src="https://api.gitlytics.dev/api/logos/php.svg?variant=clay&shape=squircle&theme=gitlytics-dark&v=2" alt="PHP" width="56" />
-<img src="https://api.gitlytics.dev/api/logos/cplusplus.svg?variant=clay&shape=squircle&theme=gitlytics-dark&v=2" alt="C++" width="56" />
-<img src="https://api.gitlytics.dev/api/logos/rust.svg?variant=clay&shape=squircle&theme=gitlytics-dark&v=2" alt="Rust" width="56" />
-<img src="https://api.gitlytics.dev/api/logos/openjdk.svg?variant=clay&shape=squircle&theme=gitlytics-dark&v=2" alt="Java" width="56" />
-<img src="https://api.gitlytics.dev/api/logos/csharp.svg?variant=clay&shape=squircle&theme=gitlytics-dark&v=2" alt="C#" width="56" />
+<img src="https://raw.githubusercontent.com/transpyre001/transpyre001/main/assets/stack/typescript.svg" alt="TypeScript" width="56" />
+<img src="https://raw.githubusercontent.com/transpyre001/transpyre001/main/assets/stack/javascript.svg" alt="JavaScript" width="56" />
+<img src="https://raw.githubusercontent.com/transpyre001/transpyre001/main/assets/stack/python.svg" alt="Python" width="56" />
+<img src="https://raw.githubusercontent.com/transpyre001/transpyre001/main/assets/stack/php.svg" alt="PHP" width="56" />
+<img src="https://raw.githubusercontent.com/transpyre001/transpyre001/main/assets/stack/cplusplus.svg" alt="C++" width="56" />
+<img src="https://raw.githubusercontent.com/transpyre001/transpyre001/main/assets/stack/rust.svg" alt="Rust" width="56" />
+<img src="https://raw.githubusercontent.com/transpyre001/transpyre001/main/assets/stack/java.svg" alt="Java" width="56" />
+<img src="https://raw.githubusercontent.com/transpyre001/transpyre001/main/assets/stack/csharp.svg" alt="C#" width="56" />
 
 **Frontend**
 
-<img src="https://api.gitlytics.dev/api/logos/react.svg?variant=clay&shape=squircle&theme=gitlytics-dark&v=2" alt="React" width="56" />
-<img src="https://api.gitlytics.dev/api/logos/nextdotjs.svg?variant=clay&shape=squircle&theme=gitlytics-dark&v=2" alt="Next.js" width="56" />
-<img src="https://api.gitlytics.dev/api/logos/html5.svg?variant=clay&shape=squircle&theme=gitlytics-dark&v=2" alt="HTML5" width="56" />
-<img src="https://api.gitlytics.dev/api/logos/css3.svg?variant=clay&shape=squircle&theme=gitlytics-dark&v=2" alt="CSS3" width="56" />
-<img src="https://api.gitlytics.dev/api/logos/tailwindcss.svg?variant=clay&shape=squircle&theme=gitlytics-dark&v=2" alt="Tailwind" width="56" />
+<img src="https://raw.githubusercontent.com/transpyre001/transpyre001/main/assets/stack/react.svg" alt="React" width="56" />
+<img src="https://raw.githubusercontent.com/transpyre001/transpyre001/main/assets/stack/nextdotjs.svg" alt="Next.js" width="56" />
+<img src="https://raw.githubusercontent.com/transpyre001/transpyre001/main/assets/stack/html5.svg" alt="HTML5" width="56" />
+<img src="https://raw.githubusercontent.com/transpyre001/transpyre001/main/assets/stack/css3.svg" alt="CSS3" width="56" />
+<img src="https://raw.githubusercontent.com/transpyre001/transpyre001/main/assets/stack/tailwindcss.svg" alt="Tailwind" width="56" />
 
 **Backend**
 
-<img src="https://api.gitlytics.dev/api/logos/nodedotjs.svg?variant=clay&shape=squircle&theme=gitlytics-dark&v=2" alt="Node.js" width="56" />
-<img src="https://api.gitlytics.dev/api/logos/fastapi.svg?variant=clay&shape=squircle&theme=gitlytics-dark&v=2" alt="FastAPI" width="56" />
-<img src="https://api.gitlytics.dev/api/logos/django.svg?variant=clay&shape=squircle&theme=gitlytics-dark&v=2" alt="Django" width="56" />
-<img src="https://api.gitlytics.dev/api/logos/laravel.svg?variant=clay&shape=squircle&theme=gitlytics-dark&v=2" alt="Laravel" width="56" />
-<img src="https://api.gitlytics.dev/api/logos/dotnet.svg?variant=clay&shape=squircle&theme=gitlytics-dark&v=2" alt=".NET" width="56" />
+<img src="https://raw.githubusercontent.com/transpyre001/transpyre001/main/assets/stack/nodedotjs.svg" alt="Node.js" width="56" />
+<img src="https://raw.githubusercontent.com/transpyre001/transpyre001/main/assets/stack/fastapi.svg" alt="FastAPI" width="56" />
+<img src="https://raw.githubusercontent.com/transpyre001/transpyre001/main/assets/stack/django.svg" alt="Django" width="56" />
+<img src="https://raw.githubusercontent.com/transpyre001/transpyre001/main/assets/stack/laravel.svg" alt="Laravel" width="56" />
+<img src="https://raw.githubusercontent.com/transpyre001/transpyre001/main/assets/stack/dotnet.svg" alt=".NET" width="56" />
 
 **AI & LLM**
 
-<img src="https://api.gitlytics.dev/api/logos/openai.svg?variant=clay&shape=squircle&theme=gitlytics-dark&v=2" alt="OpenAI" width="56" />
+<img src="https://raw.githubusercontent.com/transpyre001/transpyre001/main/assets/stack/openai.svg" alt="OpenAI" width="56" />
 <img src="https://img.shields.io/badge/RAG-C8613A?style=for-the-badge" alt="RAG" height="28" />
 <img src="https://img.shields.io/badge/AI_Agents-E0A184?style=for-the-badge" alt="AI Agents" height="28" />
 <img src="https://img.shields.io/badge/Prompt_Engineering-9A86B8?style=for-the-badge" alt="Prompt Engineering" height="28" />
 
 **Data & Cloud**
 
-<img src="https://api.gitlytics.dev/api/logos/postgresql.svg?variant=clay&shape=squircle&theme=gitlytics-dark&v=2" alt="PostgreSQL" width="56" />
-<img src="https://api.gitlytics.dev/api/logos/amazonaws.svg?variant=clay&shape=squircle&theme=gitlytics-dark&v=2" alt="AWS" width="56" />
-<img src="https://api.gitlytics.dev/api/logos/docker.svg?variant=clay&shape=squircle&theme=gitlytics-dark&v=2" alt="Docker" width="56" />
-<img src="https://api.gitlytics.dev/api/logos/kubernetes.svg?variant=clay&shape=squircle&theme=gitlytics-dark&v=2" alt="Kubernetes" width="56" />
+<img src="https://raw.githubusercontent.com/transpyre001/transpyre001/main/assets/stack/postgresql.svg" alt="PostgreSQL" width="56" />
+<img src="https://raw.githubusercontent.com/transpyre001/transpyre001/main/assets/stack/aws.svg" alt="AWS" width="56" />
+<img src="https://raw.githubusercontent.com/transpyre001/transpyre001/main/assets/stack/docker.svg" alt="Docker" width="56" />
+<img src="https://raw.githubusercontent.com/transpyre001/transpyre001/main/assets/stack/kubernetes.svg" alt="Kubernetes" width="56" />
 
 **CMS & Platforms**
 
-<img src="https://api.gitlytics.dev/api/logos/drupal.svg?variant=clay&shape=squircle&theme=gitlytics-dark&v=2" alt="Drupal" width="56" />
-<img src="https://api.gitlytics.dev/api/logos/wordpress.svg?variant=clay&shape=squircle&theme=gitlytics-dark&v=2" alt="WordPress" width="56" />
-<img src="https://api.gitlytics.dev/api/logos/mysql.svg?variant=clay&shape=squircle&theme=gitlytics-dark&v=2" alt="SQL" width="56" />
+<img src="https://raw.githubusercontent.com/transpyre001/transpyre001/main/assets/stack/drupal.svg" alt="Drupal" width="56" />
+<img src="https://raw.githubusercontent.com/transpyre001/transpyre001/main/assets/stack/wordpress.svg" alt="WordPress" width="56" />
+<img src="https://raw.githubusercontent.com/transpyre001/transpyre001/main/assets/stack/mysql.svg" alt="SQL" width="56" />
 
 </div>
 
