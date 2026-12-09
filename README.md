@@ -35,16 +35,6 @@ I bridge **business strategy, technical architecture, and engineering execution*
 
 ---
 
-## 📊 Live GitHub Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=transpyre001&bg_color=0D0D0B&color=C8613A&line=E0A184&point=F4F1EA&area=true&hide_border=true" alt="Activity Graph" width="100%" />
-
-</div>
-
----
-
 ## 🐍 Contribution Snake
 
 <div align="center">
