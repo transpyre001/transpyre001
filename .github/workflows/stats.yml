@@ -10,25 +10,28 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: write
+      pages: read
     steps:
       - name: Checkout
         uses: actions/checkout@v4
 
       - name: Generate stats card
-        uses: stats-organization/github-readme-stats-action@v1
+        uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
           options: username=transpyre001&show_icons=true&theme=dark&bg_color=0D0D0B&title_color=C8613A&icon_color=E0A184&text_color=F4F1EA&border_color=26251F
           path: assets/stats/stats.svg
           token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: true
 
       - name: Generate top languages card
-        uses: stats-organization/github-readme-stats-action@v1
+        uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
           options: username=transpyre001&layout=compact&theme=dark&bg_color=0D0D0B&title_color=C8613A&text_color=F4F1EA&border_color=26251F
           path: assets/stats/top-langs.svg
           token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: true
 
       - name: Commit cards
         run: |
