@@ -65,51 +65,52 @@ I bridge **business strategy, technical architecture, and engineering execution*
 
 **Languages**
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white)
+**Languages**
+
+<img src="https://api.gitlytics.dev/api/logos/typescript.svg?variant=clay&shape=squircle&theme=gitlytics-dark&v=2" alt="TypeScript" width="56" />
+<img src="https://api.gitlytics.dev/api/logos/javascript.svg?variant=clay&shape=squircle&theme=gitlytics-dark&v=2" alt="JavaScript" width="56" />
+<img src="https://api.gitlytics.dev/api/logos/python.svg?variant=clay&shape=squircle&theme=gitlytics-dark&v=2" alt="Python" width="56" />
+<img src="https://api.gitlytics.dev/api/logos/php.svg?variant=clay&shape=squircle&theme=gitlytics-dark&v=2" alt="PHP" width="56" />
+<img src="https://api.gitlytics.dev/api/logos/cplusplus.svg?variant=clay&shape=squircle&theme=gitlytics-dark&v=2" alt="C++" width="56" />
+<img src="https://api.gitlytics.dev/api/logos/rust.svg?variant=clay&shape=squircle&theme=gitlytics-dark&v=2" alt="Rust" width="56" />
+<img src="https://api.gitlytics.dev/api/logos/openjdk.svg?variant=clay&shape=squircle&theme=gitlytics-dark&v=2" alt="Java" width="56" />
+<img src="https://api.gitlytics.dev/api/logos/csharp.svg?variant=clay&shape=squircle&theme=gitlytics-dark&v=2" alt="C#" width="56" />
 
 **Frontend**
 
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+<img src="https://api.gitlytics.dev/api/logos/react.svg?variant=clay&shape=squircle&theme=gitlytics-dark&v=2" alt="React" width="56" />
+<img src="https://api.gitlytics.dev/api/logos/nextdotjs.svg?variant=clay&shape=squircle&theme=gitlytics-dark&v=2" alt="Next.js" width="56" />
+<img src="https://api.gitlytics.dev/api/logos/html5.svg?variant=clay&shape=squircle&theme=gitlytics-dark&v=2" alt="HTML5" width="56" />
+<img src="https://api.gitlytics.dev/api/logos/css3.svg?variant=clay&shape=squircle&theme=gitlytics-dark&v=2" alt="CSS3" width="56" />
+<img src="https://api.gitlytics.dev/api/logos/tailwindcss.svg?variant=clay&shape=squircle&theme=gitlytics-dark&v=2" alt="Tailwind" width="56" />
 
 **Backend**
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+<img src="https://api.gitlytics.dev/api/logos/nodedotjs.svg?variant=clay&shape=squircle&theme=gitlytics-dark&v=2" alt="Node.js" width="56" />
+<img src="https://api.gitlytics.dev/api/logos/fastapi.svg?variant=clay&shape=squircle&theme=gitlytics-dark&v=2" alt="FastAPI" width="56" />
+<img src="https://api.gitlytics.dev/api/logos/django.svg?variant=clay&shape=squircle&theme=gitlytics-dark&v=2" alt="Django" width="56" />
+<img src="https://api.gitlytics.dev/api/logos/laravel.svg?variant=clay&shape=squircle&theme=gitlytics-dark&v=2" alt="Laravel" width="56" />
+<img src="https://api.gitlytics.dev/api/logos/dotnet.svg?variant=clay&shape=squircle&theme=gitlytics-dark&v=2" alt=".NET" width="56" />
 
 **AI & LLM**
 
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-![RAG](https://img.shields.io/badge/RAG-C8613A?style=for-the-badge)
-![AI Agents](https://img.shields.io/badge/AI_Agents-E0A184?style=for-the-badge)
-![Prompt Eng](https://img.shields.io/badge/Prompt_Engineering-9A86B8?style=for-the-badge)
+<img src="https://api.gitlytics.dev/api/logos/openai.svg?variant=clay&shape=squircle&theme=gitlytics-dark&v=2" alt="OpenAI" width="56" />
+<img src="https://img.shields.io/badge/RAG-C8613A?style=for-the-badge" alt="RAG" height="28" />
+<img src="https://img.shields.io/badge/AI_Agents-E0A184?style=for-the-badge" alt="AI Agents" height="28" />
+<img src="https://img.shields.io/badge/Prompt_Engineering-9A86B8?style=for-the-badge" alt="Prompt Engineering" height="28" />
 
 **Data & Cloud**
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+<img src="https://api.gitlytics.dev/api/logos/postgresql.svg?variant=clay&shape=squircle&theme=gitlytics-dark&v=2" alt="PostgreSQL" width="56" />
+<img src="https://api.gitlytics.dev/api/logos/amazonaws.svg?variant=clay&shape=squircle&theme=gitlytics-dark&v=2" alt="AWS" width="56" />
+<img src="https://api.gitlytics.dev/api/logos/docker.svg?variant=clay&shape=squircle&theme=gitlytics-dark&v=2" alt="Docker" width="56" />
+<img src="https://api.gitlytics.dev/api/logos/kubernetes.svg?variant=clay&shape=squircle&theme=gitlytics-dark&v=2" alt="Kubernetes" width="56" />
 
 **CMS & Platforms**
 
-![Drupal](https://img.shields.io/badge/Drupal-0678BE?style=for-the-badge&logo=drupal&logoColor=white)
-![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
-![Sitecore](https://img.shields.io/badge/Sitecore-EB1F25?style=for-the-badge&logo=sitecore&logoColor=white)
+<img src="https://api.gitlytics.dev/api/logos/drupal.svg?variant=clay&shape=squircle&theme=gitlytics-dark&v=2" alt="Drupal" width="56" />
+<img src="https://api.gitlytics.dev/api/logos/wordpress.svg?variant=clay&shape=squircle&theme=gitlytics-dark&v=2" alt="WordPress" width="56" />
+<img src="https://api.gitlytics.dev/api/logos/mysql.svg?variant=clay&shape=squircle&theme=gitlytics-dark&v=2" alt="SQL" width="56" />
 
 </div>
 
