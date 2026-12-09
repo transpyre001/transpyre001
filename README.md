@@ -6,7 +6,7 @@
 #### 10+ years turning business strategy into shipping software.
 
 <p>
-  <a href="https://sergeyarutyunov.vercel.app"><img src="https://img.shields.io/badge/Portfolio-sergeyarutyunov.com-C8613A?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+  <a href="https://sergeyarutyunov.vercel.app"><img src="https://img.shields.io/badge/Portfolio-sergeyarutyunov.vercel.app-C8613A?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
   <a href="https://www.linkedin.com/in/sergeyarutyunov/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:software.top0808@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <img src="https://img.shields.io/badge/Boston%2C_MA-📍-8A857A?style=for-the-badge" />
