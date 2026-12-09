@@ -13,8 +13,8 @@
 </p>
 
 <p>
-  <img src="https://komarev.com/ghpvc/?username=predstream08&label=Profile%20views&color=C8613A&style=flat-square" />
-  <img src="https://img.shields.io/github/followers/predstream08?label=Followers&style=flat-square&color=8A857A" />
+  <img src="https://komarev.com/ghpvc/?username=transpyre001&label=Profile%20views&color=C8613A&style=flat-square" />
+  <img src="https://img.shields.io/github/followers/transpyre001?label=Followers&style=flat-square&color=8A857A" />
 </p>
 
 </div>
@@ -39,7 +39,7 @@ I bridge **business strategy, technical architecture, and engineering execution*
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=predstream08&bg_color=0D0D0B&color=C8613A&line=E0A184&point=F4F1EA&area=true&hide_border=true" alt="Activity Graph" width="100%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=transpyre001&bg_color=0D0D0B&color=C8613A&line=E0A184&point=F4F1EA&area=true&hide_border=true" alt="Activity Graph" width="100%" />
 
 </div>
 
@@ -50,9 +50,9 @@ I bridge **business strategy, technical architecture, and engineering execution*
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/predstream08/predstream08/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/predstream08/predstream08/output/github-contribution-grid-snake.svg" />
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/predstream08/predstream08/output/github-contribution-grid-snake.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/transpyre001/transpyre001/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/transpyre001/transpyre001/output/github-contribution-grid-snake.svg" />
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/transpyre001/transpyre001/output/github-contribution-grid-snake.svg" />
 </picture>
 
 </div>
@@ -63,7 +63,7 @@ I bridge **business strategy, technical architecture, and engineering execution*
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/predstream08/predstream08/main/profile-3d-contrib/profile-night-rainbow.svg" alt="3D Contribution Graph" width="100%" />
+<img src="https://raw.githubusercontent.com/transpyre001/transpyre001/main/profile-3d-contrib/profile-night-rainbow.svg" alt="3D Contribution Graph" width="100%" />
 
 </div>
 
@@ -192,14 +192,14 @@ Bridging strategy and engineering — budgets, agile delivery, and cross-functio
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=predstream08&show_icons=true&theme=dark&bg_color=0D0D0B&title_color=C8613A&icon_color=E0A184&text_color=F4F1EA&border_color=26251F&hide_border=false" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=predstream08&layout=compact&theme=dark&bg_color=0D0D0B&title_color=C8613A&text_color=F4F1EA&border_color=26251F" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=transpyre001&show_icons=true&theme=dark&bg_color=0D0D0B&title_color=C8613A&icon_color=E0A184&text_color=F4F1EA&border_color=26251F&hide_border=false" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=transpyre001&layout=compact&theme=dark&bg_color=0D0D0B&title_color=C8613A&text_color=F4F1EA&border_color=26251F" />
 
 </div>
 
 <div align="center">
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=predstream08&theme=dark&background=0D0D0B&stroke=26251F&ring=C8613A&fire=E0A184&currStreakLabel=F4F1EA&sideLabels=8A857A&dates=8A857A" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=transpyre001&theme=dark&background=0D0D0B&stroke=26251F&ring=C8613A&fire=E0A184&currStreakLabel=F4F1EA&sideLabels=8A857A&dates=8A857A" />
 
 </div>
 
