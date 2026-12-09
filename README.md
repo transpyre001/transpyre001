@@ -181,13 +181,6 @@ Bridging strategy and engineering — budgets, agile delivery, and cross-functio
 
 <div align="center">
 
-<img height="165" src="https://raw.githubusercontent.com/transpyre001/transpyre001/main/assets/stats/stats.svg" />
-<img height="165" src="https://raw.githubusercontent.com/transpyre001/transpyre001/main/assets/stats/top-langs.svg" />
-
-</div>
-
-<div align="center">
-
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=transpyre001&theme=dark&background=0D0D0B&stroke=26251F&ring=C8613A&fire=E0A184&currStreakLabel=F4F1EA&sideLabels=8A857A&dates=8A857A" />
 
 </div>
