@@ -1,41 +1,33 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=C8613A&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Sergey+Arutyunov;Full-Stack+Engineer+%26+Digital+PM;Building+AI-powered+web+platforms" alt="Typing SVG" />
+<h1>Sergey Arutyunov</h1>
 
-### Senior Full-Stack Engineer & Digital Project Manager
-#### 10+ years turning business strategy into shipping software.
+<strong>Senior Full-Stack Engineer & Digital Project Manager</strong><br/>
+<sub>10+ years turning business strategy into shipping software.</sub>
 
-<p>
-  <a href="https://sergeyarutyunov.vercel.app"><img src="https://img.shields.io/badge/Portfolio-sergeyarutyunov.vercel.app-C8613A?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/sergeyarutyunov/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:software.top0808@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <img src="https://img.shields.io/badge/Boston%2C_MA-📍-8A857A?style=for-the-badge" />
-</p>
+<br/><br/>
 
-<p>
-  <img src="https://komarev.com/ghpvc/?username=transpyre001&label=Profile%20views&color=C8613A&style=flat-square" />
-  <img src="https://img.shields.io/github/followers/transpyre001?label=Followers&style=flat-square&color=8A857A" />
-</p>
+<a href="https://sergeyarutyunov.vercel.app"><img src="https://img.shields.io/badge/Portfolio-sergeyarutyunov.vercel.app-26251F?style=flat-square" /></a>
+<a href="https://www.linkedin.com/in/sergeyarutyunov/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:software.top0808@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-555555?style=flat-square&logo=gmail&logoColor=white" /></a>
+<img src="https://img.shields.io/badge/Boston%2C_MA-8A857A?style=flat-square" />
 
 </div>
 
 ---
 
-## 👋 About Me
+## About
 
-I'm a **Digital Project Manager and Senior Software Engineer** with **10+ years** leading complex IT initiatives, enterprise digital transformation, website migrations, platform development, and technology implementations across **healthcare, e-commerce, digital agencies, and enterprise** organizations.
+Senior engineer and project lead with **10+ years** building production web platforms and AI-powered applications across **healthcare, e-commerce, digital agencies, and enterprise** organizations. I bridge business strategy, technical architecture, and hands-on engineering — and I care about shipping reliable software that holds up in production.
 
-I bridge **business strategy, technical architecture, and engineering execution** — building scalable digital solutions and AI-powered applications that actually ship.
-
-- 🔭 Currently building **AI/LLM-powered** applications and agentic workflows
-- 🌱 Deep in **React · Next.js · TypeScript · Node · Python**
-- 🏥 Background in **healthcare & regulated content** (HCP campaigns, Veeva, WCAG/Section 508)
-- 📈 Shipped **70+ enterprise websites** and delivered **25% faster** on-time delivery
-- ⚡ Fun fact: this portfolio's every interaction is hand-written — no page builders
+- **AI / LLM** — production applications, agentic workflows, RAG, and model evaluation
+- **Full-Stack** — React · Next.js · TypeScript · Node · Python · PostgreSQL
+- **Enterprise** — CMS migrations (Drupal, Sitecore), regulated healthcare content (Veeva, WCAG/Section 508)
+- **Delivery** — 70+ enterprise sites shipped, 25% faster on-time delivery
 
 ---
 
-## 🧊 3D Contribution Graph
+## 3D Contribution Graph
 
 <div align="center">
 
@@ -45,7 +37,7 @@ I bridge **business strategy, technical architecture, and engineering execution*
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 <div align="center">
 
@@ -79,9 +71,9 @@ I bridge **business strategy, technical architecture, and engineering execution*
 **AI & LLM**
 
 <img src="https://raw.githubusercontent.com/transpyre001/transpyre001/main/assets/stack/openai.svg" alt="OpenAI" width="56" />
-<img src="https://img.shields.io/badge/RAG-C8613A?style=for-the-badge" alt="RAG" height="28" />
-<img src="https://img.shields.io/badge/AI_Agents-E0A184?style=for-the-badge" alt="AI Agents" height="28" />
-<img src="https://img.shields.io/badge/Prompt_Engineering-9A86B8?style=for-the-badge" alt="Prompt Engineering" height="28" />
+<img src="https://img.shields.io/badge/RAG-26251F?style=flat-square" alt="RAG" height="20" />
+<img src="https://img.shields.io/badge/AI_Agents-26251F?style=flat-square" alt="AI Agents" height="20" />
+<img src="https://img.shields.io/badge/Prompt_Engineering-26251F?style=flat-square" alt="Prompt Engineering" height="20" />
 
 **Data & Cloud**
 
@@ -100,19 +92,19 @@ I bridge **business strategy, technical architecture, and engineering execution*
 
 ---
 
-## 🚀 What I Do
+## What I Do
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🧩 Full-Stack Development
+### Full-Stack Development
 End-to-end delivery — React/Next.js front ends, Node/Python APIs, and relational data layers built to scale.
 
 </td>
 <td width="50%" valign="top">
 
-### 🤖 AI & LLM Applications
+### AI & LLM Applications
 Agentic systems, RAG, prompt engineering, and model evaluation — AI that holds up in production.
 
 </td>
@@ -120,13 +112,13 @@ Agentic systems, RAG, prompt engineering, and model evaluation — AI that holds
 <tr>
 <td width="50%" valign="top">
 
-### 🏗️ Enterprise Platforms
+### Enterprise Platforms
 Large-scale CMS migrations (Drupal, Sitecore, WordPress) across dozens of enterprise sites.
 
 </td>
 <td width="50%" valign="top">
 
-### 📊 Digital Project Leadership
+### Digital Project Leadership
 Bridging strategy and engineering — budgets, agile delivery, and cross-functional teams.
 
 </td>
@@ -135,35 +127,34 @@ Bridging strategy and engineering — budgets, agile delivery, and cross-functio
 
 ---
 
-## 📌 Featured Projects
+## Featured Projects
 
 <div align="center">
 
 <a href="https://sergeyarutyunov.vercel.app/#projects">
-<img src="https://img.shields.io/badge/🧾_Real_Estate_Owner_Dashboard-View_Project-C8613A?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Real_Estate_Owner_Dashboard-26251F?style=flat-square" />
 </a>
 <a href="https://sergeyarutyunov.vercel.app/#projects">
-<img src="https://img.shields.io/badge/📰_Armenian_Mirror--Spectator-View_Project-E0A184?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Armenian_Mirror--Spectator-26251F?style=flat-square" />
 </a>
 <a href="https://sergeyarutyunov.vercel.app/#projects">
-<img src="https://img.shields.io/badge/🗺️_Travel_Gyumri-View_Project-7D8A6A?style=for-the-badge" />
-</a>
-<br/>
-<a href="https://sergeyarutyunov.vercel.app/#projects">
-<img src="https://img.shields.io/badge/💐_Gulbankian's_Florist-View_Project-9A86B8?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Travel_Gyumri-26251F?style=flat-square" />
 </a>
 <a href="https://sergeyarutyunov.vercel.app/#projects">
-<img src="https://img.shields.io/badge/⚖️_New_England_Law_Firm-View_Project-8A857A?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Gulbankian's_Florist-26251F?style=flat-square" />
 </a>
 <a href="https://sergeyarutyunov.vercel.app/#projects">
-<img src="https://img.shields.io/badge/🍵_TEEKANNE_Strategy-View_Project-C8613A?style=for-the-badge" />
+<img src="https://img.shields.io/badge/New_England_Law_Firm-26251F?style=flat-square" />
+</a>
+<a href="https://sergeyarutyunov.vercel.app/#projects">
+<img src="https://img.shields.io/badge/TEEKANNE_Strategy-26251F?style=flat-square" />
 </a>
 
 </div>
 
 ---
 
-## 📈 GitHub Stats
+## GitHub Stats
 
 <div align="center">
 
@@ -173,7 +164,7 @@ Bridging strategy and engineering — budgets, agile delivery, and cross-functio
 
 ---
 
-## 💼 Experience Highlights
+## Experience Highlights
 
 - **Software Development & AI Solutions Lead** @ Creative Repute — Python/TS/LLM, code review, AI evaluation
 - **Digital Technology Lead** @ Inizio Evoke — healthcare campaigns (Veeva, Workfront)
