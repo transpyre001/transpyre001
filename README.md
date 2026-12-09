@@ -35,6 +35,40 @@ I bridge **business strategy, technical architecture, and engineering execution*
 
 ---
 
+## 📊 Live GitHub Activity
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=predstream08&bg_color=0D0D0B&color=C8613A&line=E0A184&point=F4F1EA&area=true&hide_border=true" alt="Activity Graph" width="100%" />
+
+</div>
+
+---
+
+## 🐍 Contribution Snake
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/predstream08/predstream08/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/predstream08/predstream08/output/github-contribution-grid-snake.svg" />
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/predstream08/predstream08/output/github-contribution-grid-snake.svg" />
+</picture>
+
+</div>
+
+---
+
+## 🧊 3D Contribution Graph
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/predstream08/predstream08/main/profile-3d-contrib/profile-night-rainbow.svg" alt="3D Contribution Graph" width="100%" />
+
+</div>
+
+---
+
 ## 🛠️ Tech Stack
 
 <div align="center">
@@ -130,23 +164,23 @@ Bridging strategy and engineering — budgets, agile delivery, and cross-functio
 
 <div align="center">
 
-<a href="https://sergeyarutyunov.com/#projects">
+<a href="https://sergeyarutyunov.vercel.app/#projects">
 <img src="https://img.shields.io/badge/🧾_Real_Estate_Owner_Dashboard-View_Project-C8613A?style=for-the-badge" />
 </a>
-<a href="https://sergeyarutyunov.com/#projects">
+<a href="https://sergeyarutyunov.vercel.app/#projects">
 <img src="https://img.shields.io/badge/📰_Armenian_Mirror--Spectator-View_Project-E0A184?style=for-the-badge" />
 </a>
-<a href="https://sergeyarutyunov.com/#projects">
+<a href="https://sergeyarutyunov.vercel.app/#projects">
 <img src="https://img.shields.io/badge/🗺️_Travel_Gyumri-View_Project-7D8A6A?style=for-the-badge" />
 </a>
 <br/>
-<a href="https://sergeyarutyunov.com/#projects">
+<a href="https://sergeyarutyunov.vercel.app/#projects">
 <img src="https://img.shields.io/badge/💐_Gulbankian's_Florist-View_Project-9A86B8?style=for-the-badge" />
 </a>
-<a href="https://sergeyarutyunov.com/#projects">
+<a href="https://sergeyarutyunov.vercel.app/#projects">
 <img src="https://img.shields.io/badge/⚖️_New_England_Law_Firm-View_Project-8A857A?style=for-the-badge" />
 </a>
-<a href="https://sergeyarutyunov.com/#projects">
+<a href="https://sergeyarutyunov.vercel.app/#projects">
 <img src="https://img.shields.io/badge/🍵_TEEKANNE_Strategy-View_Project-C8613A?style=for-the-badge" />
 </a>
 
