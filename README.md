@@ -9,9 +9,6 @@
 
 </div>
 
----
-
-## About
 
 Senior engineer and project lead with **10+ years** building production web platforms and AI-powered applications across **healthcare, e-commerce, digital agencies, and enterprise** organizations. I bridge business strategy, technical architecture, and hands-on engineering — and I care about shipping reliable software that holds up in production.
 
