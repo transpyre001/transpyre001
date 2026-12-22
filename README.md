@@ -47,24 +47,6 @@ Senior engineer and project lead with **10+ years** building production web plat
 
 
 
----
-
-## Experience
-
-**Software Development & AI Solutions Lead** — Creative Repute · *2025–Present*
-Built LLM-powered workflows and evaluated model output for accuracy and cost; code review across a distributed engineering team.
-
-**Digital Technology & Platform Lead** — Inizio Evoke · *2025*
-Delivered healthcare campaign assets for a biopharma client; improved resource utilization by 15% through delivery monitoring.
-
-**Senior Web Platform & CMS Lead** — Havas Health & You · *2024*
-Led a 70-site enterprise Drupal upgrade and 20+ deployments; drove a 25% increase in on-time delivery.
-
-**Web Platform & CMS Lead** — Watts · *2022–2023*
-Led an enterprise Sitecore CMS migration across content, UX, QA, and production deployment.
-
-**Founder & Full-Stack Lead** — Pantoo · *2012–2019*
-Founded and ran a digital solutions business, delivering full-stack websites and web applications end to end.
 
 ---
 
