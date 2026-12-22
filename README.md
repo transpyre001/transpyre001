@@ -1,6 +1,5 @@
 <div align="center">
 
-<h1>Sergey Arutyunov</h1>
 
 <strong>Senior Full-Stack Engineer & Digital Project Manager</strong><br/>
 <sub>10+ years building production web platforms and AI-powered applications.</sub>
@@ -53,7 +52,7 @@ Senior engineer and project lead with **10+ years** building production web plat
 - Rebuilt checkout to handle mixed carts with per-group date and address
 - Result: +15% YoY revenue growth
 
-> Full case studies → [sergeyarutyunov.vercel.app](https://sergeyarutyunov.vercel.app/#projects)
+
 
 ---
 
