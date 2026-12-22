@@ -6,10 +6,6 @@
 
 <br/><br/>
 
-<a href="https://sergeyarutyunov.vercel.app"><img src="https://img.shields.io/badge/Portfolio-26251F?style=flat-square" /></a>
-<a href="https://www.linkedin.com/in/sergeyarutyunov/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
-<a href="mailto:software.top0808@gmail.com"><img src="https://img.shields.io/badge/Email-555555?style=flat-square&logo=gmail&logoColor=white" /></a>
-<img src="https://img.shields.io/badge/Boston%2C_MA-8A857A?style=flat-square" />
 
 </div>
 
