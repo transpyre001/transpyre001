@@ -9,10 +9,11 @@ failing tests, and clear write-ups of what went wrong.
 
 ## Open source & projects
 
-### On-chain accounting reporting
-Methodology and rules for reproducible, audit-ready crypto treasury reports.
-Every figure traces back to a transaction.
-→ [repo](https://github.com/transpyre001/onchain-accounting-reporting)
+### llm-coding-eval-kit
+Harness that grades code submissions against held-out tests, names the root cause
+of each failure, and writes a Markdown report. Includes 4 example tasks, 14 tests
+for the tool itself, and a sample run (1 of 4 passes).
+→ [repo](https://github.com/transpyre001/llm-coding-eval-kit)
 
 ---
 
