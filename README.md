@@ -1,131 +1,45 @@
-<div align="center">
+10+ years building production software for healthcare, e-commerce and media teams.
+I focus on correctness: clear requirements, tests that prove something, careful code
+review, and written reasoning you can check.
 
-
-<strong>Senior Full-Stack Engineer & Digital Project Manager</strong><br/>
-<sub>10+ years building production web platforms and AI-powered applications.</sub>
-
-<br/><br/>
-
-
-</div>
-
-
-Senior engineer and project lead with **10+ years** building production web platforms and AI-powered applications across **healthcare, e-commerce, digital agencies, and enterprise** organizations. I bridge business strategy, technical architecture, and hands-on engineering — and I care about shipping reliable software that holds up in production.
-
-- **AI / LLM** — production applications, agentic workflows, RAG, and model evaluation
-- **Full-Stack** — React · Next.js · TypeScript · Node · Python · PostgreSQL
-- **Enterprise** — CMS migrations (Drupal, Sitecore), regulated healthcare content (Veeva, WCAG/Section 508)
-- **Delivery** — 70+ enterprise sites shipped, 25% faster on-time delivery
+**Current focus:** evaluating LLM and coding-agent output — realistic tasks,
+failing tests, and clear write-ups of what went wrong.
 
 ---
 
-## Featured Projects
+## Open source & projects
 
-### Real Estate Owner Dashboard & Management Solution
-**Role-based operations platform** · React · TypeScript · Node · PostgreSQL
-- Consolidated phone/text/spreadsheet workflows into one role-driven system (intake, workflow, financials)
-- Built product-level pricing rules that propagate across the public site and dashboard
-- Result: ~6 hours/week saved in owner admin time; proposal turnaround under 24 hours
-
-### Armenian Mirror-Spectator — Digital Transformation
-**86-year media archive modernization** · WordPress · Custom Themes · iOS/Android
-- Rebuilt information architecture and full template system across homepage, archives, and articles
-- Preserved decades of searchable archive while modernizing daily publishing
-- Result: +30% YoY readership; custom mobile app shipped
-
-### Travel Gyumri — Booking Platform
-**Custom tour booking & payments** · WordPress · Custom Plugin · PayPal
-- Built custom booking logic for fixed-date tours, capacity limits, and heritage inquiries
-- Implemented deposits, full payments, and reviews tied to specific departures
-- Result: improved tour requests and strong SEO positioning
-
-### Gulbankian's Florist — E-commerce Rebuild
-**Product-level fulfillment system** · WooCommerce · Checkout Rebuild
-- Rebuilt fulfillment at the product level (local delivery vs. nationwide shipping)
-- Rebuilt checkout to handle mixed carts with per-group date and address
-- Result: +15% YoY revenue growth
-
-
-
+### On-chain accounting reporting
+Methodology and rules for reproducible, audit-ready crypto treasury reports.
+Every figure traces back to a transaction.
+→ [repo](https://github.com/transpyre001/onchain-accounting-reporting)
 
 ---
 
-## Tech Stack
+## Client work (private repositories)
 
-**Core:** React · Next.js · TypeScript · Node.js · Python · PostgreSQL
+**Real Estate Owner Dashboard** — React · TypeScript · Node · PostgreSQL
+- Replaced phone, text and spreadsheet workflows with one role-based system.
+- Pricing rules set once now apply to both the public site and the dashboard.
 
-**AI / LLM:** OpenAI · RAG · AI Agents · Prompt Engineering · Model Evaluation
+**Armenian Mirror-Spectator** — WordPress · iOS/Android
+- Rebuilt navigation and templates for an 86-year media archive.
 
-**Backend & Data:** FastAPI · Django · Laravel · .NET · SQL · Redis
+**Travel Gyumri** — WordPress · PayPal
+- Booking, deposits and reviews tied to fixed tour dates.
 
-**Cloud & DevOps:** AWS · Docker · Kubernetes · CI/CD
-
-**CMS & Platforms:** Drupal · Sitecore · WordPress
-
-<details>
-<summary>Full stack icons</summary>
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/transpyre001/transpyre001/main/assets/stack/typescript.svg" alt="TypeScript" width="48" />
-<img src="https://raw.githubusercontent.com/transpyre001/transpyre001/main/assets/stack/javascript.svg" alt="JavaScript" width="48" />
-<img src="https://raw.githubusercontent.com/transpyre001/transpyre001/main/assets/stack/python.svg" alt="Python" width="48" />
-<img src="https://raw.githubusercontent.com/transpyre001/transpyre001/main/assets/stack/react.svg" alt="React" width="48" />
-<img src="https://raw.githubusercontent.com/transpyre001/transpyre001/main/assets/stack/nextdotjs.svg" alt="Next.js" width="48" />
-<img src="https://raw.githubusercontent.com/transpyre001/transpyre001/main/assets/stack/nodedotjs.svg" alt="Node.js" width="48" />
-<img src="https://raw.githubusercontent.com/transpyre001/transpyre001/main/assets/stack/postgresql.svg" alt="PostgreSQL" width="48" />
-<img src="https://raw.githubusercontent.com/transpyre001/transpyre001/main/assets/stack/docker.svg" alt="Docker" width="48" />
-<img src="https://raw.githubusercontent.com/transpyre001/transpyre001/main/assets/stack/aws.svg" alt="AWS" width="48" />
-<img src="https://raw.githubusercontent.com/transpyre001/transpyre001/main/assets/stack/drupal.svg" alt="Drupal" width="48" />
-
-</div>
-</details>
+**Gulbankian's Florist** — WooCommerce
+- Product-level fulfillment (local delivery vs. nationwide shipping) and checkout for mixed carts.
 
 ---
 
-## How I Work
+## Toolkit
+Python · TypeScript · React · Next.js · Node.js · PostgreSQL · Docker · AWS · Git · pytest
 
-- **Ship incrementally** — production reliability over perfect architecture.
-- **Bridge business and engineering** — translate goals into shipped software.
-- **Pragmatic on tech** — pick boring, proven solutions when they win.
-- **Own the outcome** — accountable for delivery, not just code.
+Also: FastAPI · Django · Drupal · Sitecore · WordPress
 
----
+## Certifications
+PMI — Generative AI for Project Managers (2025) · Google — Project Management (2025)
 
-## Current Focus
-
-- Building **AI/LLM-powered** applications and agentic workflows
-- Deepening **RAG, model evaluation, and prompt reliability** in production
-- **Certifications:** PMI — Generative AI for Project Managers (2025), Google — Project Management (2025)
-
----
-
-## GitHub Stats
-
-<div align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=transpyre001&theme=dark&background=0D0D0B&stroke=26251F&ring=C8613A&fire=E0A184&currStreakLabel=F4F1EA&sideLabels=8A857A&dates=8A857A" />
-
-</div>
-
----
-
-## 3D Contribution Graph
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/transpyre001/transpyre001/main/profile-3d-contrib/profile-night-rainbow.svg" alt="3D Contribution Graph" width="100%" />
-
-</div>
-
----
-
-<div align="center">
-
-<strong>Let's build something worth shipping.</strong>
-
-<br/><br/>
-
-<a href="mailto:software.top0808@gmail.com"><img src="https://img.shields.io/badge/Get_in_Touch-26251F?style=flat-square&logo=minutemailer&logoColor=white" /></a>
-
-</div>
+## Contact
+United States · software.top0808@gmail.com
